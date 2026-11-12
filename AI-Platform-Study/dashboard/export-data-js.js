@@ -25,7 +25,7 @@ const DEFAULT_STAGES = [
 
 const DEFAULT_TIMELINE = {
   source: "cochrane_dashboard_review_based_template.xlsx",
-  phase1Window: "2026-05-01 to 2026-07-31",
+  phase1Window: "Mid April to mid-December 2026",
   phaseCards: [
     ["pilot", "Pilot", "Mid March to Mid April", "Wrapping Up"],
     ["phase1", "Phase 1", "Mid April to End June", "Current Focus"],
@@ -617,7 +617,7 @@ function buildReviewBasedDashboard(sheetMap, root, sharedStrings) {
 
   const timelineReference = timelineRows.length ? {
     source: path.basename(WORKBOOK),
-    phase1Window: "2026-05-01 to 2026-07-31",
+    phase1Window: "Mid April to mid-December 2026",
     phaseCards: timelineRows.map((row) => [
       text(row.PhaseKey),
       text(row.PhaseLabel),
@@ -665,6 +665,7 @@ function buildReviewBasedDashboard(sheetMap, root, sharedStrings) {
     return {
       id: text(row.MeetingID),
       date: excelDate(row.Date, "long") || "TBD",
+      dateKey: excelDate(row.Date),
       etTime: text(row.ETTime, "TBD"),
       ukTime: text(row.UKTime, "TBD"),
       title: text(row.Title, "Meeting slot available"),

@@ -2044,19 +2044,15 @@ function renderUpcomingMeetings() {
   const target = document.getElementById("upcomingMeetings");
   if (!target) return;
 
-  const rows = (dashboardData.upcomingMeetings || []).slice(0, 4);
+  const now = new Date();
+  const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
+  const rows = (dashboardData.upcomingMeetings || [])
+    .filter((meeting) => meeting.dateKey >= today && !/completed|cancelled/i.test(meeting.status || ""))
+    .slice(0, 4);
 
-  while (rows.length < 4) {
-    rows.push({
-      date: "TBD",
-      etTime: "TBD",
-      ukTime: "TBD",
-      title: "Meeting slot available",
-      agenda: "Add meeting agenda.",
-      attendees: "TBD",
-      Organiser: "TBD",
-      status: "Placeholder"
-    });
+  if (!rows.length) {
+    target.innerHTML = '<div class="empty-state"><strong>No upcoming meetings scheduled</strong></div>';
+    return;
   }
 
   target.innerHTML = rows.map((meeting, index) => {
@@ -2068,8 +2064,8 @@ function renderUpcomingMeetings() {
     return '<article class="meeting-card' + linkedClass + '"' + clickAttr + '>' +
       '<div class="meeting-date">' +
         '<strong>' + escapeHtml(meeting.date || "TBD") + '</strong>' +
-        '<span><b>EDT:</b> ' + escapeHtml(meeting.etTime || meeting.time || "TBD") + '</span>' +
-        '<span><b>BST:</b> ' + escapeHtml(meeting.ukTime || "TBD") + '</span>' +
+        '<span><b>ET:</b> ' + escapeHtml(meeting.etTime || meeting.time || "TBD") + '</span>' +
+        '<span><b>UK:</b> ' + escapeHtml(meeting.ukTime || "TBD") + '</span>' +
       '</div>' +
 
       '<div>' +
