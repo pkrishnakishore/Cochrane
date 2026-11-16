@@ -4866,6 +4866,12 @@ body {
   width: auto !important;
 }
 
+#phaseStrip .phase:first-child > span:first-child,
+#phaseStrip .phase.current > span:first-child {
+  display: block;
+  max-width: calc(100% - 94px);
+}
+
 
 /* Six-column review intake pipeline, aligned to Excel category names */
 .triage-grid {
