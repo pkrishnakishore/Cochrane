@@ -487,8 +487,8 @@ const phase1Workflow = [
     "id": "w61",
     "order": 61,
     "group": "Analysis and downstream work",
-    "activity": "Afroditi analysis",
-    "responsible": "Afroditi",
+    "activity": "Statistical analysis",
+    "responsible": "Claus",
     "remarks": ""
   },
   {
@@ -574,7 +574,7 @@ const workflowMetadata = {
   58: { shortName: "Stability study", dependsOn: [55], blocks: [63] },
   59: { shortName: "Follow-up", dependsOn: [57], blocks: [63] },
   60: { shortName: "Adjudication work", dependsOn: [25, 40, 56], blocks: [63] },
-  61: { shortName: "Afroditi analysis", dependsOn: [55, 56], blocks: [63] },
+  61: { shortName: "Statistical analysis", dependsOn: [55, 56], blocks: [63] },
   62: { shortName: "Downstream errors", dependsOn: [55, 56], blocks: [63] },
   63: { shortName: "Final analysis", dependsOn: [57, 58, 59, 60, 61, 62], blocks: [] }
 };
