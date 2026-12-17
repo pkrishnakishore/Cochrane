@@ -105,8 +105,9 @@ function unzipWorkbook(workbookPath) {
     childProcess.execFileSync("powershell", [
       "-NoProfile",
       "-Command",
-      `Expand-Archive -LiteralPath '${safeZip}' -DestinationPath '${safeTmp}' -Force`
+      `Expand-Archive -LiteralPath '${safeZip}' -DestinationPath '${safeTmp}' -Force -ErrorAction Stop`
     ], { stdio: "ignore" });
+    if (!fs.existsSync(path.join(tmp, "xl", "workbook.xml"))) throw new Error("Incomplete extraction");
   } catch {
     try {
       childProcess.execFileSync("powershell", [
@@ -744,7 +745,7 @@ function buildReviewBasedDashboard(sheetMap, root, sharedStrings) {
     .sort()
     .at(-1) || today;
   const workstreamSnapshot = matrixHeader < 0 ? null : {
-    asOf: lastUpdated,
+    asOf: matrixRows[1]?.[0]?.match(/^As of ([^.]+)/i)?.[1] || lastUpdated,
     reviews: matrixRows[matrixHeader].slice(2, 10),
     sections: workstreamSections,
     gates: (matrixRows.find((row) => String(row[0]).startsWith("KEY GATES")) || [])[0] || "",
