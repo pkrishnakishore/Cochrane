@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository when using it. Cite institutional outputs and articles separately."
+title: "Cochrane AI Platform Study — coordination dashboard"
+authors:
+  - family-names: Pandalaneni
+    given-names: Krishna Kishore
+    orcid: "https://orcid.org/0009-0001-3479-3649"
+repository-code: "https://github.com/pkrishnakishore/Cochrane"
+url: "https://github.com/pkrishnakishore/Cochrane"
+license: MIT
+keywords:
+  - evidence-synthesis
+  - research-software
+  - data-infrastructure

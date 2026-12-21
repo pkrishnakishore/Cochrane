@@ -4,6 +4,8 @@ Static GitHub Pages dashboard for the Cochrane AI Platform Study. The Excel work
 
 ## Commands
 
+Use Node.js 22 or 24 with npm. The exporter uses built-in Node modules and calls PowerShell on Windows or the system `unzip` utility on macOS and Linux. The lockfile records an empty third-party dependency set. Run these commands in `AI-Platform-Study/dashboard/`.
+
 ```bash
 npm install
 npm run validate
@@ -18,7 +20,7 @@ npm run start
 3. Use stable `ReviewID`, `WorkflowStepID`, `TaskID`, and `LinkedTaskID` values.
 4. Save and close Excel before exporting.
 
-During the transition, the exporter also supports the workbook at the project root. If both root and `data/` copies exist, it uses the newest saved workbook.
+The exporter reads only `data/cochrane_dashboard_backend_template.xlsx`. Keep other saved copies outside the public repository.
 
 ## Generate Data
 
@@ -44,6 +46,8 @@ Run:
 npm run start
 ```
 
+On Windows, double-click [start-dashboard.cmd](start-dashboard.cmd) after setup. It changes to the dashboard directory and runs the same server as `npm run start`. Keep the terminal open while using the dashboard. Stop it with Ctrl+C.
+
 Open:
 
 ```text
@@ -56,14 +60,14 @@ When using the local server, refreshing the dashboard also regenerates `data.js`
 
 1. Run `npm run export`.
 2. Review the local dashboard.
-3. Commit and push:
+3. Review the workbook and generated data for public release. Display flags only control the interface. Commit approved changes to the relevant files below.
    - `index.html`
    - `styles.css`
    - `app.js`
    - `data.js`
    - `export-data-js.js`
    - `serve-dashboard.js`
-   - `package.json`
+   - `package.json` and `package-lock.json`
    - `README.md`
    - `data/cochrane_dashboard_backend_template.xlsx`
 4. Deploy the repository root with GitHub Pages.

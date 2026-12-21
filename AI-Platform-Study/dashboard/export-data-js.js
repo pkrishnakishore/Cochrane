@@ -51,28 +51,11 @@ function warn(message) {
   console.warn(`Warning: ${message}`);
 }
 
-function findWorkbook() {
-  const explicit = process.argv.find((arg) => arg.startsWith("--workbook="));
-  if (explicit) return path.resolve(explicit.replace("--workbook=", ""));
-
-  const folders = [__dirname, path.join(__dirname, "data")].filter(fs.existsSync);
-  const candidates = folders.flatMap((folder) =>
-    fs.readdirSync(folder)
-      .filter((name) =>
-        /^cochrane_dashboard.*\.xlsx$/i.test(name) &&
-        !name.startsWith("~$")
-      )
-      .map((name) => path.join(folder, name))
-  );
-
-  if (!candidates.length) {
-    return path.join(__dirname, "cochrane_dashboard_review_based_template_v5_new_reviews_pipeline.xlsx");
-  }
-
-  return candidates.sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs)[0];
+// Local exports and the refresh server must always use the same input.
+const WORKBOOK = path.join(__dirname, "data", "cochrane_dashboard_backend_template.xlsx");
+if (process.argv.some((arg) => arg.startsWith("--workbook"))) {
+  die("Use data/cochrane_dashboard_backend_template.xlsx. Workbook overrides are no longer supported.");
 }
-
-const WORKBOOK = findWorkbook();
 
 function decodeXml(value) {
   return String(value || "")

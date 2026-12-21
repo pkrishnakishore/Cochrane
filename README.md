@@ -27,14 +27,17 @@ All dashboard files are in `AI-Platform-Study/dashboard/`:
 
 ## Run locally
 
-Requires Node.js. From the repository root:
+Use Node.js 22 or 24 with npm. The exporter uses built-in Node modules and calls PowerShell on Windows or the system `unzip` utility on macOS and Linux. The lockfile records an empty third-party dependency set. From the repository root:
 
 ```sh
 cd AI-Platform-Study/dashboard
+npm install
 npm run validate
 npm run export
 npm run start
 ```
+
+On Windows, double-click [start-dashboard.cmd](AI-Platform-Study/dashboard/start-dashboard.cmd) after setup. It changes to the dashboard directory and runs the same server as `npm run start`. Keep the terminal open while using the dashboard. Stop it with Ctrl+C.
 
 Open `http://127.0.0.1:4173/`. Validation checks workbook structure and records; it is not scientific validation of study outcomes.
 
@@ -42,7 +45,7 @@ Open `http://127.0.0.1:4173/`. Validation checks workbook structure and records;
 
 Excel workbook → validation → generated data.js → static dashboard.
 
-Edit the workbook, close Excel, validate, export, inspect the dashboard, and review the diff before committing. The exporter supports both the root workbook and the `data/` copy and chooses the newest saved copy; avoid editing both independently.
+Edit the workbook, close Excel, validate, export, inspect the dashboard, and review the diff before committing. The only workbook input is `data/cochrane_dashboard_backend_template.xlsx` relative to the dashboard folder. File timestamps never determine which workbook is used.
 
 GitHub Pages serves committed static files; it does not run the exporter online. The local server regenerates data on dashboard refresh, which can modify `data.js`.
 
@@ -56,3 +59,7 @@ These ESIC papers are separate outputs, not results of the dashboard study:
 
 - **Pandalaneni, K. K., & Working Group 2 (2026).** Data sharing and reuse in evidence synthesis. *Journal of Clinical Epidemiology*, 112526. [Published article](https://doi.org/10.1016/j.jclinepi.2026.112526).
 - **Saran, A., Macleod, M., and colleagues, including Pandalaneni, K. K. (2026).** Safe and responsible use of AI in evidence synthesis. *Journal of Clinical Epidemiology*, 112520. [Published article](https://doi.org/10.1016/j.jclinepi.2026.112520).
+
+## Citation and reuse
+
+[Citation](CITATION.cff) · [ORCID](https://orcid.org/0009-0001-3479-3649) · [MIT license for original code](LICENSE). Study data and third-party materials are excluded.
