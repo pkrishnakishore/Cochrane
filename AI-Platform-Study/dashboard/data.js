@@ -2,7 +2,7 @@
 // GENERATED FROM cochrane_dashboard_backend_template.xlsx. Do not edit generated data by hand.
 
 const dashboardData = {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-23",
   "projectName": "Cochrane AI Platform Study",
   "dashboardSubtitle": "Executive and Operations Dashboard",
   "timelineReference": {
@@ -552,15 +552,15 @@ const dashboardData = {
       "title": "Blood pressure targets for hypertension in people with diabetes mellitus",
       "shortName": "BP Targets",
       "phase": "Phase 1",
-      "status": "Adjudication complete; corrected automated full-text output received; analysis validation underway",
+      "status": "Adjudication complete. Statistical validation pending",
       "tool": "Laser AI",
       "lead": "Doreen Larvie",
       "risk": "High",
       "currentStage": "Analysis",
-      "currentUpdate": "Corrected automated full-text results for 88 records were received on 24 November. Final 2x2 validation, AI time denominator and report/PDF mapping remain open.",
-      "nextAction": "Validate the 2x2 tables and AI timing denominator; confirm report-level mapping and the corrected output with Claus",
-      "lastUpdated": "2026-11-30",
-      "communicationSupport": "Corrected automated full-text results for 88 records were received on 24 November. Final 2x2 validation, AI time denominator and report/PDF mapping remain open.",
+      "currentUpdate": "Corrected automated full-text results cover 88 records. Doreen was contacted on 17 December about RevMan and meta-analysis readiness.",
+      "nextAction": "Claus to validate results. Obtain final RevMan data and meta-analyses for Jo-Ana and Max to assess downstream impact.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "Corrected automated full-text results cover 88 records. Doreen was contacted on 17 December about RevMan and meta-analysis readiness.",
       "communicationLog": [
         {
           "id": "comm-phase1-01-004",
@@ -839,25 +839,25 @@ const dashboardData = {
       "tracker": {
         "plannedWindow": "",
         "plannedGate": "Analysis",
-        "targetDate": "Immediate - analysis validation",
-        "variance": "Adjudication is complete; statistical validation and downstream-impact inputs remain open",
+        "targetDate": "Awaiting Doreen",
+        "variance": "Awaiting Doreen",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Adjudication complete; corrected automated full-text output received; analysis validation underway",
-          "state": "Adjudication complete; corrected automated full-text output received; analysis validation underway"
+          "value": "Adjudication complete. Statistical validation pending",
+          "state": "Adjudication complete. Statistical validation pending"
         },
         {
           "label": "Target",
-          "value": "Immediate - analysis validation",
-          "state": "Adjudication complete; corrected automated full-text output received; analysis validation underway"
+          "value": "Awaiting Doreen",
+          "state": "Adjudication complete. Statistical validation pending"
         },
         {
           "label": "Tool",
           "value": "Laser AI",
-          "state": "Adjudication complete; corrected automated full-text output received; analysis validation underway"
+          "state": "Adjudication complete. Statistical validation pending"
         }
       ]
     },
@@ -866,15 +866,15 @@ const dashboardData = {
       "title": "Systemic pharmacological treatments for chronic plaque psoriasis",
       "shortName": "Psoriasis",
       "phase": "Phase 1",
-      "status": "Adjudication and 2x2 tables complete; statistical validation and automated rerun pending",
+      "status": "Adjudication and network meta-analysis complete",
       "tool": "Nested Knowledge",
       "lead": "Laurence Le Cleach / Sivem Afach",
       "risk": "High",
       "currentStage": "Analysis",
-      "currentUpdate": "Preliminary tables are available. Claus's statistical review, the automated rerun, RIS/PDF mapping and time denominators remain unconfirmed.",
-      "nextAction": "Ask Claus to validate the 2x2 tables; confirm automated rerun, report/PDF mapping and time denominators",
-      "lastUpdated": "2026-11-30",
-      "communicationSupport": "Preliminary tables are available. Claus's statistical review, the automated rerun, RIS/PDF mapping and time denominators remain unconfirmed.",
+      "currentUpdate": "The review team confirmed completion of the network meta-analysis. The updated systematic review is under review.",
+      "nextAction": "Request final dataset and network meta-analysis results for Jo-Ana and Max. Confirm automated rerun with Paweł and Noosheen before statistical validation by Claus.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "The review team confirmed completion of the network meta-analysis. The updated systematic review is under review.",
       "communicationLog": [],
       "files": {
         "RIS": true,
@@ -1132,25 +1132,25 @@ const dashboardData = {
       "tracker": {
         "plannedWindow": "",
         "plannedGate": "Analysis",
-        "targetDate": "Immediate - statistical validation and automated rerun",
-        "variance": "Adjudication is complete, but the metrics remain provisional pending validation and automated file mapping",
+        "targetDate": "Awaiting files and rerun confirmation",
+        "variance": "Awaiting files and rerun confirmation",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Adjudication and 2x2 tables complete; statistical validation and automated rerun pending",
-          "state": "Adjudication and 2x2 tables complete; statistical validation and automated rerun pending"
+          "value": "Adjudication and network meta-analysis complete",
+          "state": "Adjudication and network meta-analysis complete"
         },
         {
           "label": "Target",
-          "value": "Immediate - statistical validation and automated rerun",
-          "state": "Adjudication and 2x2 tables complete; statistical validation and automated rerun pending"
+          "value": "Awaiting files and rerun confirmation",
+          "state": "Adjudication and network meta-analysis complete"
         },
         {
           "label": "Tool",
           "value": "Nested Knowledge",
-          "state": "Adjudication and 2x2 tables complete; statistical validation and automated rerun pending"
+          "state": "Adjudication and network meta-analysis complete"
         }
       ]
     },
@@ -1159,15 +1159,15 @@ const dashboardData = {
       "title": "Interventions for increasing fruit and vegetable consumption in children aged five years and under",
       "shortName": "Fruit & Veg",
       "phase": "Phase 1",
-      "status": "Full-text screening complete. Extraction planning for one of six eligible studies",
+      "status": "Screening analysis complete. Sisson (2025) selected",
       "tool": "Laser AI",
       "lead": "Rebecca K. Hodder",
       "risk": "Medium",
       "currentStage": "Extraction preparation",
-      "currentUpdate": "Rebecca shared screening results with six eligible primary studies. The team can extract one study in February 2027. Results were forwarded to Sean.",
-      "nextAction": "Confirm random study selection with Gerald and agree the extraction plan with Sean.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "Rebecca shared screening results with six eligible primary studies. The team can extract one study in February 2027. Results were forwarded to Sean.",
+      "currentUpdate": "Six primary studies reported results. Sisson (2025) was selected for extraction in both arms.",
+      "nextAction": "Rebecca to coordinate both extractions and flag later exclusions. Obtain updated synthesis results and send outputs to Sean for adjudication preparation.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "Six primary studies reported results. Sisson (2025) was selected for extraction in both arms.",
       "communicationLog": [
         {
           "id": "comm-phase1-03-004",
@@ -1489,24 +1489,24 @@ const dashboardData = {
         "plannedWindow": "",
         "plannedGate": "Extraction preparation",
         "targetDate": "February 2027",
-        "variance": "Screening decisions are complete; extraction is blocked until reference-standard agreement and remaining PDF checks",
+        "variance": "February 2027",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Full-text screening complete. Extraction planning for one of six eligible studies",
-          "state": "Full-text screening complete. Extraction planning for one of six eligible studies"
+          "value": "Screening analysis complete. Sisson (2025) selected",
+          "state": "Screening analysis complete. Sisson (2025) selected"
         },
         {
           "label": "Target",
           "value": "February 2027",
-          "state": "Full-text screening complete. Extraction planning for one of six eligible studies"
+          "state": "Screening analysis complete. Sisson (2025) selected"
         },
         {
           "label": "Tool",
           "value": "Laser AI",
-          "state": "Full-text screening complete. Extraction planning for one of six eligible studies"
+          "state": "Screening analysis complete. Sisson (2025) selected"
         }
       ]
     },
@@ -1515,15 +1515,15 @@ const dashboardData = {
       "title": "Vitamin C supplementation for prevention and treatment of pneumonia",
       "shortName": "Vitamin C",
       "phase": "Phase 1",
-      "status": "Abstract screening complete in both arms; full-text PDFs and reviewer-level timings pending",
+      "status": "Abstract screening complete. Full-text start unconfirmed",
       "tool": "Laser AI",
       "lead": "Syeda Kanza Naqvi / Jai Das",
       "risk": "Medium",
       "currentStage": "Full-text preparation",
-      "currentUpdate": "The 16 December follow-up requested confirmation of remaining PDFs, full-text screening start and completion timing.",
-      "nextAction": "Confirm PDF availability, screening start and reviewer timings.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "The 16 December follow-up requested confirmation of remaining PDFs, full-text screening start and completion timing.",
+      "currentUpdate": "Awaiting confirmation of outstanding PDFs, reviewer counts and timings following the 16 December request.",
+      "nextAction": "Kanza to confirm PDF availability and screening timeline for both arms. Meghan can assist with Laser AI setup.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "Awaiting confirmation of outstanding PDFs, reviewer counts and timings following the 16 December request.",
       "communicationLog": [
         {
           "id": "comm-phase1-05-001",
@@ -1754,25 +1754,25 @@ const dashboardData = {
       "tracker": {
         "plannedWindow": "",
         "plannedGate": "Full-text preparation",
-        "targetDate": "Awaiting PDFs and time clarification",
-        "variance": "Both abstract arms complete; full-text set and PDF package are still in preparation",
+        "targetDate": "Awaiting Kanza",
+        "variance": "Awaiting Kanza",
         "assessment": "Ready"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Abstract screening complete in both arms; full-text PDFs and reviewer-level timings pending",
-          "state": "Abstract screening complete in both arms; full-text PDFs and reviewer-level timings pending"
+          "value": "Abstract screening complete. Full-text start unconfirmed",
+          "state": "Abstract screening complete. Full-text start unconfirmed"
         },
         {
           "label": "Target",
-          "value": "Awaiting PDFs and time clarification",
-          "state": "Abstract screening complete in both arms; full-text PDFs and reviewer-level timings pending"
+          "value": "Awaiting Kanza",
+          "state": "Abstract screening complete. Full-text start unconfirmed"
         },
         {
           "label": "Tool",
           "value": "Laser AI",
-          "state": "Abstract screening complete in both arms; full-text PDFs and reviewer-level timings pending"
+          "state": "Abstract screening complete. Full-text start unconfirmed"
         }
       ]
     },
@@ -1781,15 +1781,15 @@ const dashboardData = {
       "title": "Probiotics for the prevention of paediatric antibiotic-associated diarrhoea",
       "shortName": "Probiotics AAD",
       "phase": "Phase 1",
-      "status": "Extraction calibration awaiting confirmation",
+      "status": "Calibration complete. Six trials approved. NK AI run complete",
       "tool": "Nested Knowledge",
       "lead": "Jeremy Steen / Bradley Johnston",
       "risk": "Medium",
-      "currentStage": "Extraction calibration",
-      "currentUpdate": "The team expected calibration by 14 December. Gerald confirmed that obscure studies classified as awaiting review do not require extraction.",
-      "nextAction": "Confirm calibration completion and collect extraction counts and time logs.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "The team expected calibration by 14 December. Gerald confirmed that obscure studies classified as awaiting review do not require extraction.",
+      "currentStage": "Data extraction",
+      "currentUpdate": "Meghan added supplemental files and ran the AI. Reviewer extraction and conventional consensus remain unconfirmed.",
+      "nextAction": "Confirm 35 items with Sean. Bradley to complete AI-assisted extraction. Jeremy to complete conventional consensus and provide timings. Obtain final screening reference standard.",
+      "lastUpdated": "2026-12-22",
+      "communicationSupport": "Meghan added supplemental files and ran the AI. Reviewer extraction and conventional consensus remain unconfirmed.",
       "communicationLog": [],
       "files": {
         "RIS": true,
@@ -1822,7 +1822,7 @@ const dashboardData = {
           "name": "Data Extraction / Analysis",
           "human": 0,
           "ai": 0,
-          "status": "Calibration underway"
+          "status": "In Progress"
         },
         {
           "name": "Review Workflow Status: Full 63 Actions",
@@ -1899,8 +1899,8 @@ const dashboardData = {
         "onboarding": "Complete",
         "setup": "Complete",
         "abstract": "Complete",
-        "fullText": "Active",
-        "extraction": "",
+        "fullText": "Complete",
+        "extraction": "Active",
         "analysis": ""
       },
       "workflowStatus": {
@@ -1974,26 +1974,26 @@ const dashboardData = {
       },
       "tracker": {
         "plannedWindow": "",
-        "plannedGate": "Extraction calibration",
-        "targetDate": "Awaiting confirmation",
-        "variance": "Full-text work continues; extraction has not been confirmed to start beyond calibration",
+        "plannedGate": "Data extraction",
+        "targetDate": "Early to mid-January 2027 for conventional consensus",
+        "variance": "Early to mid-January 2027 for conventional consensus",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Extraction calibration awaiting confirmation",
-          "state": "Extraction calibration awaiting confirmation"
+          "value": "Calibration complete. Six trials approved. NK AI run complete",
+          "state": "Calibration complete. Six trials approved. NK AI run complete"
         },
         {
           "label": "Target",
-          "value": "Awaiting confirmation",
-          "state": "Extraction calibration awaiting confirmation"
+          "value": "Early to mid-January 2027 for conventional consensus",
+          "state": "Calibration complete. Six trials approved. NK AI run complete"
         },
         {
           "label": "Tool",
           "value": "Nested Knowledge",
-          "state": "Extraction calibration awaiting confirmation"
+          "state": "Calibration complete. Six trials approved. NK AI run complete"
         }
       ]
     },
@@ -2002,15 +2002,15 @@ const dashboardData = {
       "title": "Human milk-derived versus bovine milk-derived fortifier for prevention of mortality and morbidity in preterm neonates",
       "shortName": "Human Milk Fortifier",
       "phase": "Phase 1",
-      "status": "Both extraction arms complete. Export format pending confirmation",
+      "status": "Both extraction arms complete. Dataset harmonization pending",
       "tool": "Nested Knowledge",
       "lead": "Mohan Pammi",
       "risk": "High",
-      "currentStage": "Adjudication handoff",
-      "currentUpdate": "Mohan confirmed 18 NK extractions. Murali shared the complete conventional Covidence export. Sean had not received the results at follow-up.",
-      "nextAction": "Confirm whether Sean needs the July template, then transfer both outputs and confirm receipt.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "Mohan confirmed 18 NK extractions. Murali shared the complete conventional Covidence export. Sean had not received the results at follow-up.",
+      "currentStage": "Adjudication preparation",
+      "currentUpdate": "Nested Knowledge covers 18 studies. Murali supplied the conventional export and clarified extraction fields.",
+      "nextAction": "Sean to export NK data, harmonize both datasets and randomly select 10 studies. Andreea to coordinate adjudication after handoff.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "Nested Knowledge covers 18 studies. Murali supplied the conventional export and clarified extraction fields.",
       "communicationLog": [],
       "files": {
         "RIS": true,
@@ -2209,26 +2209,26 @@ const dashboardData = {
       },
       "tracker": {
         "plannedWindow": "",
-        "plannedGate": "Adjudication handoff",
-        "targetDate": "Awaiting format confirmation",
-        "variance": "Both extraction arms are complete; reference-standard preparation awaits the conventional file and output checks",
+        "plannedGate": "Adjudication preparation",
+        "targetDate": "January 2027 for NK export",
+        "variance": "January 2027 for NK export",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Both extraction arms complete. Export format pending confirmation",
-          "state": "Both extraction arms complete. Export format pending confirmation"
+          "value": "Both extraction arms complete. Dataset harmonization pending",
+          "state": "Both extraction arms complete. Dataset harmonization pending"
         },
         {
           "label": "Target",
-          "value": "Awaiting format confirmation",
-          "state": "Both extraction arms complete. Export format pending confirmation"
+          "value": "January 2027 for NK export",
+          "state": "Both extraction arms complete. Dataset harmonization pending"
         },
         {
           "label": "Tool",
           "value": "Nested Knowledge",
-          "state": "Both extraction arms complete. Export format pending confirmation"
+          "state": "Both extraction arms complete. Dataset harmonization pending"
         }
       ]
     },
@@ -2237,15 +2237,15 @@ const dashboardData = {
       "title": "Preventive lipid-based nutrient supplements given with complementary foods to infants and young children 6 to 23 months of age for health, nutrition, and developmental outcomes",
       "shortName": "LNS",
       "phase": "Phase 1",
-      "status": "Abstract screening underway; counts, results and timings pending",
+      "status": "Abstract screening underway at last report",
       "tool": "Laser AI",
       "lead": "Jai Das",
       "risk": "Medium",
       "currentStage": "Abstract screening",
-      "currentUpdate": "The 16 December follow-up requested screening counts by arm, reviewer time by stage and a completion estimate.",
-      "nextAction": "Obtain interim counts, reviewer timings and expected completion.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "The 16 December follow-up requested screening counts by arm, reviewer time by stage and a completion estimate.",
+      "currentUpdate": "No updated arm-specific counts or completion date confirmed.",
+      "nextAction": "Follow up with Kanza on progress in both arms, completion dates and reviewer-level timings.",
+      "lastUpdated": "2026-12-21",
+      "communicationSupport": "No updated arm-specific counts or completion date confirmed.",
       "communicationLog": [
         {
           "id": "comm-phase1-08-001",
@@ -2421,25 +2421,25 @@ const dashboardData = {
       "tracker": {
         "plannedWindow": "",
         "plannedGate": "Abstract screening",
-        "targetDate": "Awaiting review-team results",
-        "variance": "Screening remains underway; the earlier one-to-two-week estimate has not been confirmed as a completion date",
+        "targetDate": "Awaiting Kanza",
+        "variance": "Awaiting Kanza",
         "assessment": "Ready"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "Abstract screening underway; counts, results and timings pending",
-          "state": "Abstract screening underway; counts, results and timings pending"
+          "value": "Abstract screening underway at last report",
+          "state": "Abstract screening underway at last report"
         },
         {
           "label": "Target",
-          "value": "Awaiting review-team results",
-          "state": "Abstract screening underway; counts, results and timings pending"
+          "value": "Awaiting Kanza",
+          "state": "Abstract screening underway at last report"
         },
         {
           "label": "Tool",
           "value": "Laser AI",
-          "state": "Abstract screening underway; counts, results and timings pending"
+          "state": "Abstract screening underway at last report"
         }
       ]
     },
@@ -2448,15 +2448,15 @@ const dashboardData = {
       "title": "Retention procedures for stabilising tooth position after treatment with orthodontic braces",
       "shortName": "Orthodontic Retention",
       "phase": "Phase 1",
-      "status": "60 included studies. Revised extraction template submitted",
+      "status": "Screening complete. Extraction form in preparation",
       "tool": "Nested Knowledge",
       "lead": "Álvaro Limones / Concepción Martín Álvaro",
       "risk": "High",
       "currentStage": "Extraction setup",
-      "currentUpdate": "Meghan confirmed 60 included studies. The team submitted 30 defined data items. Manual extraction was cleared to start. NK form readiness remains unconfirmed.",
-      "nextAction": "Confirm NK form readiness and manual extraction progress before comparing outputs.",
-      "lastUpdated": "2026-12-16",
-      "communicationSupport": "Meghan confirmed 60 included studies. The team submitted 30 defined data items. Manual extraction was cleared to start. NK form readiness remains unconfirmed.",
+      "currentUpdate": "Meghan expects the revised Nested Knowledge form during the week of 4 January. Manual extraction is authorized.",
+      "nextAction": "Sean to randomly select 10 unique studies and analyse screening accuracy in January. Meghan to tag studies and share a sample export so the team can align both arms.",
+      "lastUpdated": "2026-12-23",
+      "communicationSupport": "Meghan expects the revised Nested Knowledge form during the week of 4 January. Manual extraction is authorized.",
       "communicationLog": [
         {
           "id": "comm-phase1-09-001",
@@ -2647,25 +2647,25 @@ const dashboardData = {
       "tracker": {
         "plannedWindow": "",
         "plannedGate": "Extraction setup",
-        "targetDate": "Awaiting NK configuration",
-        "variance": "Both arms are screening; the NK reference count and final PDF import still need confirmation",
+        "targetDate": "Week of 4 January 2027 for NK form",
+        "variance": "Week of 4 January 2027 for NK form",
         "assessment": "In Progress"
       },
       "timelineGates": [
         {
           "label": "Status",
-          "value": "60 included studies. Revised extraction template submitted",
-          "state": "60 included studies. Revised extraction template submitted"
+          "value": "Screening complete. Extraction form in preparation",
+          "state": "Screening complete. Extraction form in preparation"
         },
         {
           "label": "Target",
-          "value": "Awaiting NK configuration",
-          "state": "60 included studies. Revised extraction template submitted"
+          "value": "Week of 4 January 2027 for NK form",
+          "state": "Screening complete. Extraction form in preparation"
         },
         {
           "label": "Tool",
           "value": "Nested Knowledge",
-          "state": "60 included studies. Revised extraction template submitted"
+          "state": "Screening complete. Extraction form in preparation"
         }
       ]
     }
@@ -3168,7 +3168,7 @@ const dashboardData = {
       "mitigation": "",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-01-2",
@@ -3183,7 +3183,7 @@ const dashboardData = {
       "mitigation": "Needed to confirm whether AI and conventional workflows are aligned before next stage",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-01-3",
@@ -3198,7 +3198,7 @@ const dashboardData = {
       "mitigation": "Required for study analysis and comparison",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-02-4",
@@ -3213,7 +3213,7 @@ const dashboardData = {
       "mitigation": "Needed before AI-assisted data extraction begins in NK",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-02-5",
@@ -3228,7 +3228,7 @@ const dashboardData = {
       "mitigation": "Conventional outputs need to match agreed standalone data item structure",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-03-6",
@@ -3243,7 +3243,7 @@ const dashboardData = {
       "mitigation": "Conventional RIS files received; compare with Laser AI results",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-03-7",
@@ -3258,7 +3258,7 @@ const dashboardData = {
       "mitigation": "Extraction has not started; agree the final included studies first",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-03-8",
@@ -3273,7 +3273,7 @@ const dashboardData = {
       "mitigation": "Submitted sheets include screening and coordination activities",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-05-9",
@@ -3288,7 +3288,7 @@ const dashboardData = {
       "mitigation": "Both abstract arms are complete, but the full-text package and time records are not yet verified",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-21"
     },
     {
       "id": "critical-phase1-09-10",
@@ -3303,7 +3303,7 @@ const dashboardData = {
       "mitigation": "Check the duplicate and new article, link remaining PDFs and reconcile both platform sets",
       "impact": "",
       "source": "Review sheet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-23"
     }
   ],
   "resources": [
